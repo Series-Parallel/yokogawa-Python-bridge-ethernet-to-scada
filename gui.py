@@ -250,6 +250,10 @@ def main():
     if args.shot:
         def snap():
             from PIL import ImageGrab
+            app.attributes("-topmost", True)      # make sure nothing covers us
+            app.lift()
+            app.update()
+            time.sleep(0.5)
             app.update_idletasks()
             x, y = app.winfo_rootx(), app.winfo_rooty()
             ImageGrab.grab((x, y, x + app.winfo_width(), y + app.winfo_height())).save(args.shot)
