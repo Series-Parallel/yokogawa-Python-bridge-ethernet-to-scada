@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.db
+*.log
+wt500_sim.png
+gui_shot.png

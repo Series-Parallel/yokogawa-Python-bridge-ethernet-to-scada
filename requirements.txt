@@ -1,0 +1,7 @@
+# Simulation needs nothing beyond the standard library (+ matplotlib for show_latest.py)
+matplotlib
+# Real meter over Ethernet (VXI-11, no NI-VISA needed)
+pyvisa
+pyvisa-py
+# SQL Server (also install "ODBC Driver 17/18 for SQL Server" from Microsoft)
+pyodbc
